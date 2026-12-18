@@ -29,6 +29,14 @@ que no aparece la cara de Jorge.
 - Colores: los unos en `#0f8a5f`, los ceros en `#d8f0e4`.
 - Se usa en la cabecera (pequeño) y en el favicon.
 
+### Animación (elegida por Jorge: opción B, en bucle)
+
+- Al cargar caen columnas de ceros y unos, como en Matrix, y donde van pasando se va dibujando el candil.
+- Cada columna arranca con un retraso al azar de hasta 0,9 s y baja a 42 ms por fila.
+- Al terminar espera 2,2 s, se borra y vuelve a empezar.
+- Con "reducir movimiento" del sistema, el candil se dibuja fijo, sin animación.
+- Vive en `assets/candil.js`; el HTML solo pone `<pre class="candil" data-candil="3">`.
+
 ## Paleta y tipografía
 
 | Uso | Color |
@@ -63,6 +71,7 @@ Tipografía: `system-ui` (la misma de hoy). Titular de portada 30 px en escritor
 | `assets/estilo.css` | Se reescribe completo: tema claro, una sola columna, filas de proyecto |
 | `assets/candil.js` | Nuevo: genera el candil en los elementos con `data-candil` |
 | `assets/img/favicon.png` | Se regenera a partir de la misma rejilla del candil |
+| `assets/img/og.png` | Se regenera con el tema nuevo: fondo blanco, candil en verde y el nombre |
 | `assets/i18n.js`, `assets/app.js`, `assets/video/*`, `assets/demos/*` | No se tocan |
 
 ## Verificación antes de publicar

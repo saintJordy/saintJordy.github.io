@@ -6,7 +6,7 @@
 <title data-i18n="meta.title">Jorge Laguna — Enfermero con formación en desarrollo de software</title>
 <meta name="description" content="Portafolio de Jorge Eliecer Laguna Arenas: 6 proyectos propios de software para salud y finanzas, funcionando y con código abierto." data-i18n-content="meta.description">
 <meta name="author" content="Jorge Eliecer Laguna Arenas">
-<meta name="theme-color" content="#0f172a">
+<meta name="theme-color" content="#ffffff">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
@@ -28,7 +28,7 @@
 
 <header class="cabecera">
   <a class="marca" href="#inicio">
-    <span class="iniciales" aria-hidden="true">JL</span>
+    <pre class="candil" data-candil="3" aria-hidden="true"></pre>
     <span>Jorge Laguna</span>
   </a>
   <nav class="nav" aria-label="Principal">
@@ -44,21 +44,19 @@
 
   <!-- 1. Portada -->
   <section class="portada" id="inicio">
-    <div class="portada-texto">
-      <p class="sobretitulo">Popayán, Colombia · <span data-i18n="hero.dato3">100 % remoto</span></p>
-      <h1 data-i18n="hero.nombre">Jorge Eliecer Laguna Arenas</h1>
-      <p class="titular" data-i18n="hero.titular">Enfermero con formación en desarrollo de software</p>
-      <p class="frase" data-i18n="hero.frase">20 años en urgencias y hospitalización. Hoy construyo herramientas que automatizan lo que antes se hacía a mano.</p>
-      <div class="botones">
-        <a class="btn primario" href="#proyectos" data-i18n="hero.btnProyectos">Ver los 6 proyectos</a>
-        <a class="btn" href="mailto:jorgeuke@gmail.com?subject=Solicitud%20de%20CV%20-%20Portafolio" data-i18n="hero.btnCV">Pedir el CV</a>
-        <a class="btn" href="mailto:jorgeuke@gmail.com" data-i18n="hero.btnCorreo">Escríbeme</a>
-      </div>
-      <ul class="datos">
-        <li data-i18n="hero.dato1">6 proyectos propios publicados</li>
-        <li data-i18n="hero.dato2">20 años de experiencia clínica</li>
-      </ul>
+    <p class="sobretitulo">Popayán, Colombia · <span data-i18n="hero.dato3">100 % remoto</span></p>
+    <h1 data-i18n="hero.nombre">Jorge Eliecer Laguna Arenas</h1>
+    <p class="titular" data-i18n="hero.titular">Enfermero con formación en desarrollo de software</p>
+    <p class="frase" data-i18n="hero.frase">20 años en urgencias y hospitalización. Hoy construyo herramientas que automatizan lo que antes se hacía a mano.</p>
+    <div class="botones">
+      <a class="btn primario" href="#proyectos" data-i18n="hero.btnProyectos">Ver los 6 proyectos</a>
+      <a class="btn" href="mailto:jorgeuke@gmail.com?subject=Solicitud%20de%20CV%20-%20Portafolio" data-i18n="hero.btnCV">Pedir el CV</a>
+      <a class="btn" href="mailto:jorgeuke@gmail.com" data-i18n="hero.btnCorreo">Escríbeme</a>
     </div>
+    <ul class="datos">
+      <li data-i18n="hero.dato1">6 proyectos propios publicados</li>
+      <li data-i18n="hero.dato2">20 años de experiencia clínica</li>
+    </ul>
   </section>
 
   <!-- 2. Cómo pensé esto -->
@@ -76,12 +74,9 @@
     <h2 data-i18n="proy.titulo">Los 6 proyectos</h2>
     <p class="sub" data-i18n="proy.sub">Cada uno resuelve un problema real. Todos tienen el código abierto.</p>
 
-    <div class="rejilla">
+    <div class="lista">
 
       <article class="tarjeta">
-        <div class="media">
-          <video muted loop playsinline preload="none" poster="assets/img/mis-finanzas.png" data-video="assets/video/mis-finanzas.webm"></video>
-        </div>
         <div class="cuerpo">
           <h3 data-i18n="p1.nombre">Mis Finanzas</h3>
           <p class="etq" data-i18n="proy.problema">El problema</p>
@@ -97,12 +92,12 @@
             <a class="btn primario" href="https://github.com/saintJordy/mis-finanzas" target="_blank" rel="noopener" data-i18n="proy.verCodigo">Ver el código</a>
           </div>
         </div>
+        <div class="media">
+          <video muted loop playsinline preload="none" poster="assets/img/mis-finanzas.png" data-video="assets/video/mis-finanzas.webm"></video>
+        </div>
       </article>
 
       <article class="tarjeta">
-        <div class="media">
-          <video muted loop playsinline preload="none" poster="assets/img/reporte-horas.png" data-video="assets/video/reporte-horas.webm"></video>
-        </div>
         <div class="cuerpo">
           <h3 data-i18n="p2.nombre">Reporte mensual de horas</h3>
           <p class="etq" data-i18n="proy.problema">El problema</p>
@@ -114,12 +109,12 @@
             <a class="btn primario" href="https://github.com/saintJordy/reporte-mensual-horas" target="_blank" rel="noopener" data-i18n="proy.verCodigo">Ver el código</a>
           </div>
         </div>
+        <div class="media">
+          <video muted loop playsinline preload="none" poster="assets/img/reporte-horas.png" data-video="assets/video/reporte-horas.webm"></video>
+        </div>
       </article>
 
       <article class="tarjeta">
-        <div class="media">
-          <video muted loop playsinline preload="none" poster="assets/img/cambios-de-turno.png" data-video="assets/video/cambios-de-turno.webm"></video>
-        </div>
         <div class="cuerpo">
           <h3 data-i18n="p3.nombre">Gestión de cambios de turno</h3>
           <p class="etq" data-i18n="proy.problema">El problema</p>
@@ -132,12 +127,12 @@
             <button class="btn" type="button" data-demo="assets/demos/cambios-de-turno/index.html" data-i18n="proy.probar">Probar la app</button>
           </div>
         </div>
+        <div class="media">
+          <video muted loop playsinline preload="none" poster="assets/img/cambios-de-turno.png" data-video="assets/video/cambios-de-turno.webm"></video>
+        </div>
       </article>
 
       <article class="tarjeta">
-        <div class="media">
-          <video muted loop playsinline preload="none" poster="assets/img/kardex.png" data-video="assets/video/kardex.webm"></video>
-        </div>
         <div class="cuerpo">
           <h3 data-i18n="p4.nombre">Kardex de enfermería y Targetón</h3>
           <p class="etq" data-i18n="proy.problema">El problema</p>
@@ -149,12 +144,12 @@
             <a class="btn primario" href="https://github.com/saintJordy/kardex-targeton" target="_blank" rel="noopener" data-i18n="proy.verCodigo">Ver el código</a>
           </div>
         </div>
+        <div class="media">
+          <video muted loop playsinline preload="none" poster="assets/img/kardex.png" data-video="assets/video/kardex.webm"></video>
+        </div>
       </article>
 
       <article class="tarjeta">
-        <div class="media">
-          <video muted loop playsinline preload="none" poster="assets/img/piel-sana-catalogo.png" data-video="assets/video/piel-sana.webm"></video>
-        </div>
         <div class="cuerpo">
           <h3 data-i18n="p5.nombre">Piel Sana</h3>
           <p class="etq" data-i18n="proy.problema">El problema</p>
@@ -166,12 +161,12 @@
             <a class="btn primario" href="https://github.com/saintJordy/paginawebpielsana" target="_blank" rel="noopener" data-i18n="proy.verCodigo">Ver el código</a>
           </div>
         </div>
+        <div class="media">
+          <video muted loop playsinline preload="none" poster="assets/img/piel-sana-catalogo.png" data-video="assets/video/piel-sana.webm"></video>
+        </div>
       </article>
 
       <article class="tarjeta">
-        <div class="media">
-          <video muted loop playsinline preload="none" poster="assets/img/encriptador.png" data-video="assets/video/encriptador.webm"></video>
-        </div>
         <div class="cuerpo">
           <h3 data-i18n="p6.nombre">Encriptador</h3>
           <p class="etq" data-i18n="proy.problema">El problema</p>
@@ -183,6 +178,9 @@
             <a class="btn primario" href="https://github.com/saintJordy/ENCRIPTADOR" target="_blank" rel="noopener" data-i18n="proy.verCodigo">Ver el código</a>
             <button class="btn" type="button" data-demo="assets/demos/encriptador/index.html" data-i18n="proy.probar">Probar la app</button>
           </div>
+        </div>
+        <div class="media">
+          <video muted loop playsinline preload="none" poster="assets/img/encriptador.png" data-video="assets/video/encriptador.webm"></video>
         </div>
       </article>
 
@@ -298,6 +296,7 @@
 </div>
 
 <script src="assets/i18n.js"></script>
+<script src="assets/candil.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>
