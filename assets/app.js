@@ -135,4 +135,36 @@
       }
     })(videos[v]);
   }
+
+  /* ---------- seccion activa en el menu ---------- */
+  var enlaces = document.querySelectorAll('.nav a[href^="#"]');
+  var secciones = [];
+  for (var e = 0; e < enlaces.length; e++) {
+    var id = enlaces[e].getAttribute('href').slice(1);
+    var seccion = document.getElementById(id);
+    if (seccion) secciones.push({ el: seccion, enlace: enlaces[e] });
+  }
+
+  function marcarActiva() {
+    var limite = window.innerHeight / 3;
+    var actual = null;
+    for (var s = 0; s < secciones.length; s++) {
+      if (secciones[s].el.getBoundingClientRect().top <= limite) actual = secciones[s];
+    }
+    for (var m = 0; m < secciones.length; m++) {
+      secciones[m].enlace.className = secciones[m] === actual ? 'activa' : '';
+    }
+  }
+
+  marcarActiva();
+
+  var pendiente = false;
+  window.addEventListener('scroll', function () {
+    if (pendiente) return;
+    pendiente = true;
+    window.requestAnimationFrame(function () {
+      pendiente = false;
+      marcarActiva();
+    });
+  });
 })();

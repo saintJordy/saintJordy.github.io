@@ -67,6 +67,7 @@ a { color: var(--acento); }
 .nav { margin-left: auto; display: flex; gap: 18px; flex-wrap: wrap; }
 .nav a { color: var(--gris); text-decoration: none; font-size: .92rem; }
 .nav a:hover, .nav a:focus-visible { color: var(--acento); }
+.nav a.activa { color: var(--acento); font-weight: 700; }
 .btn-idioma {
   border: 1px solid var(--borde); background: transparent; color: var(--texto);
   border-radius: 999px; padding: 6px 14px; font-weight: 700; font-size: .85rem; cursor: pointer;
