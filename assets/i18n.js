@@ -16,7 +16,7 @@
 
     'hero.nombre': 'Jorge Eliecer Laguna Arenas',
     'hero.titular': 'Enfermero con formación en desarrollo de software',
-    'hero.frase': '20 años en urgencias y hospitalización. Hoy construyo herramientas que automatizan lo que antes se hacía a mano.',
+    'hero.frase': '20 años en enfermería. Hoy construyo herramientas que automatizan lo que antes se hacía a mano.',
     'hero.btnProyectos': 'Ver los 6 proyectos',
     'hero.btnCV': 'Pedir el CV',
     'hero.btnCorreo': 'Escríbeme',
@@ -25,7 +25,7 @@
     'hero.dato3': '100 % remoto',
 
     'como.titulo': 'Cómo pensé esto',
-    'como.p1': 'Trabajé 20 años en urgencias. Los reportes, los cambios de turno y el kardex se diligenciaban a mano, turno por turno.',
+    'como.p1': 'Trabajé 20 años en enfermería. Los reportes, los cambios de turno y el kardex se diligenciaban a mano, turno por turno.',
     'como.p2': 'Aprendí a programar para resolver eso, no por pasatiempo: cada proyecto nace de un problema que viví en la operación diaria.',
     'como.p3': 'Hoy son 6 proyectos propios, publicados y funcionando, que cualquiera puede abrir, probar y leer por dentro.',
 
@@ -133,7 +133,7 @@
 
     'hero.nombre': 'Jorge Eliecer Laguna Arenas',
     'hero.titular': 'Nurse with a software development background',
-    'hero.frase': '20 years in emergency care and hospital wards. Today I build tools that automate what used to be done by hand.',
+    'hero.frase': '20 years in nursing. Today I build tools that automate what used to be done by hand.',
     'hero.btnProyectos': 'See the 6 projects',
     'hero.btnCV': 'Request the CV',
     'hero.btnCorreo': 'Email me',
@@ -142,7 +142,7 @@
     'hero.dato3': '100 % remote',
 
     'como.titulo': 'How I thought about this',
-    'como.p1': 'I worked 20 years in emergency care. Reports, shift changes and the medication record were filled in by hand, shift by shift.',
+    'como.p1': 'I worked 20 years in nursing. Reports, shift changes and the medication record were filled in by hand, shift by shift.',
     'como.p2': 'I learned to code to solve that, not as a hobby: every project starts from a problem I lived in daily operations.',
     'como.p3': 'Today there are 6 own projects, published and running, that anyone can open, try and read from the inside.',
 
