@@ -20,7 +20,7 @@
 
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
 <link rel="canonical" href="https://saintjordy.github.io/">
-<link rel="stylesheet" href="assets/estilo.css">
+<link rel="stylesheet" href="assets/estilo.css?v=2">
 </head>
 <body>
 
@@ -40,27 +40,20 @@
   <button class="btn-idioma" id="btn-idioma" type="button" data-i18n="nav.lang" data-i18n-title="nav.langTitle">EN</button>
 </header>
 
-<main>
+<div class="disposicion">
 
-  <!-- 1. Portada -->
-  <section class="portada" id="inicio">
+  <!-- Columna fija: nombre, titular y frase -->
+  <aside class="perfil-fijo" id="inicio">
     <p class="sobretitulo">Popayán, Colombia · <span data-i18n="hero.dato3">100 % remoto</span></p>
     <h1 data-i18n="hero.nombre">Jorge Eliecer Laguna Arenas</h1>
     <p class="titular" data-i18n="hero.titular">Enfermero con formación en desarrollo de software</p>
-    <p class="frase" data-i18n="hero.frase">20 años en enfermería. Hoy construyo herramientas que automatizan lo que antes se hacía a mano.</p>
-    <div class="botones">
-      <a class="btn primario" href="#proyectos" data-i18n="hero.btnProyectos">Ver los 6 proyectos</a>
-      <a class="btn" href="mailto:jorgeuke@gmail.com?subject=Solicitud%20de%20CV%20-%20Portafolio" data-i18n="hero.btnCV">Pedir el CV</a>
-      <a class="btn" href="mailto:jorgeuke@gmail.com" data-i18n="hero.btnCorreo">Escríbeme</a>
-    </div>
-    <ul class="datos">
-      <li data-i18n="hero.dato1">6 proyectos propios publicados</li>
-      <li data-i18n="hero.dato2">20 años de experiencia clínica</li>
-    </ul>
-  </section>
+    <p class="frase" data-i18n="hero.frase">Software hecho por quien conoce el problema desde adentro</p>
+  </aside>
 
-  <!-- 2. Cómo pensé esto -->
-  <section class="seccion como" id="como">
+  <main class="contenido">
+
+  <!-- 1. Cómo pensé esto -->
+  <section class="seccion como primera" id="como">
     <h2 data-i18n="como.titulo">Cómo pensé esto</h2>
     <ol class="pasos">
       <li data-i18n="como.p1">Trabajé 20 años en enfermería. Los reportes, los cambios de turno y el kardex se diligenciaban a mano, turno por turno.</li>
@@ -69,7 +62,7 @@
     </ol>
   </section>
 
-  <!-- 3. Los 6 proyectos -->
+  <!-- 2. Los 6 proyectos -->
   <section class="seccion" id="proyectos">
     <h2 data-i18n="proy.titulo">Los 6 proyectos</h2>
     <p class="sub" data-i18n="proy.sub">Cada uno resuelve un problema real. Todos tienen el código abierto.</p>
@@ -187,7 +180,7 @@
     </div>
   </section>
 
-  <!-- 4. Perfil en dos columnas -->
+  <!-- 3. Perfil en dos columnas -->
   <section class="seccion" id="perfil">
     <h2 data-i18n="perfil.titulo">Mi perfil en dos columnas</h2>
     <div class="columnas">
@@ -211,7 +204,7 @@
     </div>
   </section>
 
-  <!-- 5. Lo que estoy buscando -->
+  <!-- 4. Lo que estoy buscando -->
   <section class="seccion" id="busco">
     <h2 data-i18n="busco.titulo">Lo que estoy buscando</h2>
     <div class="busco">
@@ -230,7 +223,7 @@
     </div>
   </section>
 
-  <!-- 6. Certificaciones -->
+  <!-- 5. Certificaciones -->
   <section class="seccion" id="certificaciones">
     <h2 data-i18n="cert.titulo">Certificaciones y formación</h2>
     <div class="columnas">
@@ -265,7 +258,7 @@
     </div>
   </section>
 
-  <!-- 7. Contacto -->
+  <!-- 6. Contacto -->
   <section class="seccion contacto" id="contacto">
     <h2 data-i18n="contacto.titulo">Contacto</h2>
     <p class="sub" data-i18n="contacto.sub">Respondo rápido. Si necesitas el CV en otro formato o quieres ver un proyecto funcionando, escríbeme.</p>
@@ -278,6 +271,7 @@
   </section>
 
 </main>
+</div>
 
 <footer class="pie">
   <p data-i18n="pie.texto">Portafolio de Jorge Eliecer Laguna Arenas · Popayán, Cauca, Colombia</p>
@@ -295,8 +289,8 @@
   </div>
 </div>
 
-<script src="assets/i18n.js"></script>
-<script src="assets/candil.js"></script>
-<script src="assets/app.js"></script>
+<script src="assets/i18n.js?v=2"></script>
+<script src="assets/candil.js?v=2"></script>
+<script src="assets/app.js?v=2"></script>
 </body>
 </html>

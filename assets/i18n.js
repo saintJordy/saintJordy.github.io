@@ -16,7 +16,7 @@
 
     'hero.nombre': 'Jorge Eliecer Laguna Arenas',
     'hero.titular': 'Enfermero con formación en desarrollo de software',
-    'hero.frase': '20 años en enfermería. Hoy construyo herramientas que automatizan lo que antes se hacía a mano.',
+    'hero.frase': 'Software hecho por quien conoce el problema desde adentro.',
     'hero.btnProyectos': 'Ver los 6 proyectos',
     'hero.btnCV': 'Pedir el CV',
     'hero.btnCorreo': 'Escríbeme',
@@ -133,7 +133,7 @@
 
     'hero.nombre': 'Jorge Eliecer Laguna Arenas',
     'hero.titular': 'Nurse with a software development background',
-    'hero.frase': '20 years in nursing. Today I build tools that automate what used to be done by hand.',
+    'hero.frase': 'Software built by someone who knows the problem from the inside.',
     'hero.btnProyectos': 'See the 6 projects',
     'hero.btnCV': 'Request the CV',
     'hero.btnCorreo': 'Email me',
