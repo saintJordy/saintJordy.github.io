@@ -144,22 +144,6 @@ a { color: var(--acento); }
 .contacto { text-align: center; }
 .contacto .sub { margin: 0 auto 8px; }
 
-/* ---------- imagenes de los costados ---------- */
-.lado {
-  position: fixed; top: 50%; transform: translateY(-50%);
-  width: 220px; height: 220px; z-index: 1; pointer-events: none; display: none;
-}
-.lado-izq { left: calc(50% - 430px - 24px - 220px); }
-.lado-der { left: calc(50% + 430px + 24px); }
-.lado img {
-  position: absolute; inset: 0; width: 100%; height: 100%;
-  object-fit: contain; opacity: 0; transition: opacity .6s ease;
-}
-.lado img.activa { opacity: 1; }
-@media (min-width: 1360px) {
-  .lado { display: block; }
-}
-
 /* ---------- pie ---------- */
 .pie { border-top: 1px solid var(--linea); padding: 26px 20px 40px; text-align: center; color: var(--gris); font-size: .9rem; }
 .pie-codigo { font-size: .82rem; opacity: .8; }
@@ -193,5 +177,4 @@ a { color: var(--acento); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .lado img { transition: none; }
 }
