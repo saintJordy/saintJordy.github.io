@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Cambios de Turno</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SISTEMA DE GESTIÓN DE CAMBIOS DE TURNO</h1>
+            <p>SERVICIO DE URGENCIAS - GESTION DE TURNOS</p>
+        </header>
+
+        <main>
+            <!-- Selección de empleado -->
+            <section class="employee-section">
+                <h2>SOLICITUD DE CAMBIO DE TURNO</h2>
+                <div class="form-group">
+                    <label for="employeeSearch">INSERTE NUMERO DE IDENTIFICACION:</label>
+                    <input type="text" id="employeeSearch" placeholder="INSERTE NUMERO DE IDENTIFICACION">
+                    <button id="searchBtn" class="btn btn-primary">Buscar</button>
+                </div>
+
+                <div id="employeeList" class="employee-list">
+                    <!-- Los empleados se cargarán dinámicamente -->
+                </div>
+
+                <div id="selectedEmployee" class="selected-employee" style="display: none;">
+                    <h3>Empleado Seleccionado:</h3>
+                    <div class="employee-info">
+                        <p><strong>ID:</strong> <span id="empId"></span></p>
+                        <p><strong>Nombre:</strong> <span id="empName"></span></p>
+                        <p><strong>Cargo:</strong> <span id="empPosition"></span></p>
+                        <p><strong>Área:</strong> <span id="empArea"></span></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Detalles del cambio -->
+            <section class="change-section">
+                <h2>Detalles del Cambio de Turno</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="changeDate">Fecha del Cambio:</label>
+                        <input type="date" id="changeDate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="requestDate">Fecha de Solicitud:</label>
+                        <input type="date" id="requestDate" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="currentShift">Turno Actual:</label>
+                        <select id="currentShift" required>
+                            <option value="">Seleccionar turno</option>
+                            <option value="Mañana">Mañana (6:00 - 14:00)</option>
+                            <option value="Tarde">Tarde (14:00 - 22:00)</option>
+                            <option value="Noche">Noche (22:00 - 6:00)</option>
+                            <option value="Rotativo">Rotativo</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="newShift">Nuevo Turno Solicitado:</label>
+                        <select id="newShift" required>
+                            <option value="">Seleccionar turno</option>
+                            <option value="Mañana">Mañana (6:00 - 14:00)</option>
+                            <option value="Tarde">Tarde (14:00 - 22:00)</option>
+                            <option value="Noche">Noche (22:00 - 6:00)</option>
+                            <option value="Rotativo">Rotativo</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">Motivo del Cambio:</label>
+                    <textarea id="reason" rows="4" placeholder="Explique detalladamente el motivo del cambio de turno..." required></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="temporary">¿Es cambio temporal?</label>
+                        <select id="temporary" required>
+                            <option value="false">No, permanente</option>
+                            <option value="true">Sí, temporal</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" id="durationGroup" style="display: none;">
+                        <label for="duration">Duración (días):</label>
+                        <input type="number" id="duration" min="1" placeholder="Número de días">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="comments">Comentarios Adicionales:</label>
+                    <textarea id="comments" rows="3" placeholder="Observaciones adicionales..."></textarea>
+                </div>
+            </section>
+
+            <!-- Autorización -->
+            <section class="approval-section">
+                <h2>Autorización</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="supervisor">Supervisor Autorizante:</label>
+                        <input type="text" id="supervisor" placeholder="Nombre del supervisor" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="approvalDate">Fecha de Autorización:</label>
+                        <input type="date" id="approvalDate">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="approvalComments">Comentarios del Supervisor:</label>
+                    <textarea id="approvalComments" rows="2" placeholder="Aprobado/Rechazado con observaciones..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="approved" onchange="toggleApproval()">
+                        Solicitud Aprobada
+                    </label>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="actions">
+                <button id="previewBtn" class="btn btn-secondary">Vista Previa</button>
+                <button id="saveBtn" class="btn btn-primary">Guardar Solicitud</button>
+                <button id="exportBtn" class="btn btn-success">Exportar a PDF</button>
+                <button id="clearBtn" class="btn btn-danger">Limpiar Formulario</button>
+            </div>
+
+            <div id="preview" class="preview-section" style="display: none;">
+                <h2>Vista Previa del Formato</h2>
+                <div id="previewContent" class="preview-content">
+                    <!-- El contenido de vista previa se generará aquí -->
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modal para mostrar mensajes -->
+    <div id="messageModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modalTitle">Mensaje</h3>
+            <p id="modalMessage"></p>
+            <button id="modalOkBtn" class="btn btn-primary">Aceptar</button>
+        </div>
+    </div>
+
+    <script src="vendor/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.title">Jorge Laguna — Enfermero con formación en desarrollo de software</title>
+<meta name="description" content="Portafolio de Jorge Eliecer Laguna Arenas: 6 proyectos propios de software para salud y finanzas, funcionando y con código abierto." data-i18n-content="meta.description">
+<meta name="author" content="Jorge Eliecer Laguna Arenas">
+<meta name="theme-color" content="#ffffff">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saintjordy.github.io/">
+<meta property="og:title" content="Jorge Laguna — 6 proyectos propios de software">
+<meta property="og:description" content="Enfermero con formación en desarrollo de software. 6 proyectos propios, publicados y funcionando.">
+<meta property="og:image" content="https://saintjordy.github.io/assets/img/og.png">
+<meta property="og:locale" content="es_CO">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="canonical" href="https://saintjordy.github.io/">
+<link rel="stylesheet" href="assets/estilo.css?v=3">
+</head>
+<body>
+
+<a class="saltar" href="#proyectos">Ir a los proyectos</a>
+
+<header class="cabecera">
+  <a class="marca" href="#inicio" aria-label="Jorge Laguna">
+    <pre class="candil" data-candil="3" aria-hidden="true"></pre>
+  </a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#proyectos" data-i18n="nav.proyectos">Proyectos</a>
+    <a href="#perfil" data-i18n="nav.perfil">Perfil</a>
+    <a href="#certificaciones" data-i18n="nav.certificaciones">Certificaciones</a>
+    <a href="#contacto" data-i18n="nav.contacto">Contacto</a>
+  </nav>
+  <button class="btn-idioma" id="btn-idioma" type="button" data-i18n="nav.lang" data-i18n-title="nav.langTitle">EN</button>
+</header>
+
+<div class="disposicion">
+
+  <!-- Columna fija: nombre, titular y frase -->
+  <aside class="perfil-fijo" id="inicio">
+    <p class="sobretitulo">Popayán, Colombia · <span data-i18n="hero.dato3">100 % remoto</span></p>
+    <h1 data-i18n="hero.nombre">Jorge Eliecer Laguna Arenas</h1>
+    <p class="titular" data-i18n="hero.titular">Enfermero con formación en desarrollo de software</p>
+    <p class="frase" data-i18n="hero.frase">Software hecho por quien conoce el problema desde adentro</p>
+  </aside>
+
+  <main class="contenido">
+
+  <!-- 1. Cómo pensé esto -->
+  <section class="seccion como primera" id="como">
+    <h2 data-i18n="como.titulo">Cómo pensé esto</h2>
+    <ol class="pasos">
+      <li data-i18n="como.p1">Trabajé 20 años en enfermería. Los reportes, los cambios de turno y el kardex se diligenciaban a mano, turno por turno.</li>
+      <li data-i18n="como.p2">Aprendí a programar para resolver eso, no por pasatiempo: cada proyecto nace de un problema que viví en la operación diaria.</li>
+      <li data-i18n="como.p3">Hoy son 6 proyectos propios, publicados y funcionando, que cualquiera puede abrir, probar y leer por dentro.</li>
+    </ol>
+  </section>
+
+  <!-- 2. Los 6 proyectos -->
+  <section class="seccion" id="proyectos">
+    <h2 data-i18n="proy.titulo">Los 6 proyectos</h2>
+    <p class="sub" data-i18n="proy.sub">Cada uno resuelve un problema real. Todos tienen el código abierto.</p>
+
+    <div class="lista">
+
+      <article class="tarjeta">
+        <div class="cuerpo">
+          <h3 data-i18n="p4.nombre">Kardex de enfermería y Targetón</h3>
+          <p class="etq" data-i18n="proy.problema">El problema</p>
+          <p data-i18n="p4.problema">El kardex se diligenciaba a mano y el Targetón se armaba en Word.</p>
+          <p class="etq" data-i18n="proy.solucion">Qué construí</p>
+          <p data-i18n="p4.solucion">Los dos se generan en PDF con los datos ya cargados, sin volver a escribir nada.</p>
+          <p class="stack" data-i18n="p4.stack">Python · ReportLab</p>
+          <div class="acciones">
+            <a class="btn primario" href="https://github.com/saintJordy/kardex-targeton" target="_blank" rel="noopener" data-i18n="proy.verCodigo">Ver el código</a>
+          </div>
+        </div>
+        <div class="media">
+          <video muted loop playsinline preload="none" poster="assets/img/kardex.png" data-video="assets/video/kardex.webm"></video>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <div class="cuerpo">
+          <h3 data-i18n="p2.nombre">Reporte mensual de horas</h3>
+          <p class="etq" data-i18n="proy.problema">El problema</p>
+          <p data-i18n="p2.problema">El reporte de horas de un servicio se armaba a mano, turno por turno, y se perdían horas.</p>
+          <p class="etq" data-i18n="proy.solucion">Qué construí</p>
+          <p data-i18n="p2.solucion">Se marcan los turnos en pantalla y la app genera el PDF del formato ya listo para entregar.</p>
+          <p class="stack" data-i18n="p2.stack">Python · FastAPI · pandas · ReportLab</p>
+          <div class="acciones">
+            <a class="btn primario" href="https://github.com/saintJordy/reporte-mensual-horas" target="_blank" rel="noopener" data-i18n="proy.verCodigo">Ver el código</a>
+          </div>
+        </div>
+        <div class="media">
+          <video muted loop playsinline preload="none" poster="assets/img/reporte-horas.png" data-video="assets/video/reporte-horas.webm"></video>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <div class="cuerpo">
+          <h3 data-i18n="p3.nombre">Gestión de cambios de turno</h3>
+          <p class="etq" data-i18n="proy.problema">El problema</p>
+          <p data-i18n="p3.problema">Los cambios de turno se anotaban en un cuaderno y se perdían.</p>
+          <p class="etq" data-i18n="proy.solucion">Qué construí</p>
+          <p data-i18n="p3.solucion">Se solicitan, se registran y queda la bitácora de cada operación, con exportación a PDF.</p>
+          <p class="stack" data-i18n="p3.stack">HTML · CSS · JavaScript · jsPDF</p>
+          <div class="acciones">
+            <a class="btn primario" href="https://github.com/saintJordy/cambios-de-turno" target="_blank" rel="noopener" data-i18n="proy.verCodigo">Ver el código</a>
+            <button class="btn" type="button" data-demo="assets/demos/cambios-de-turno/index.html" data-i18n="proy.probar">Probar la app</button>
+          </div>
+        </div>
+        <div class="media">
+          <video muted loop playsinline preload="none" poster="assets/img/cambios-de-turno.png" data-video="assets/video/cambios-de-turno.webm"></video>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <div class="cuerpo">
+          <h3 data-i18n="p1.nombre">Mis Finanzas</h3>
+          <p class="etq" data-i18n="proy.problema">El problema</p>
+          <p data-i18n="p1.problema">Llevar las cuentas en una hoja de cálculo se desordena, y la app del celular no pasa los datos a la PC.</p>
+          <p class="etq" data-i18n="proy.solucion">Qué construí</p>
+          <p data-i18n="p1.solucion">Registras en el celular y los datos llegan solos a la PC por la red local. Funciona sin cuentas y sin internet, y el PDF del reporte se genera dentro de la app. Se instala como app en Android.</p>
+          <p class="stack" data-i18n="p1.stack">JavaScript · Node.js · PWA · Android</p>
+          <div class="galeria">
+            <img src="assets/img/mis-finanzas-celular.png" alt="Mis Finanzas en el celular: pantalla de captura" loading="lazy">
+            <img src="assets/img/mis-finanzas-bloqueo.png" alt="Mis Finanzas: pantalla de clave de 4 dígitos" loading="lazy">
+          </div>
+          <div class="acciones">
+            <a class="btn primario" href="https://github.com/saintJordy/mis-finanzas" target="_blank" rel="noopener" data-i18n="proy.verCodigo">Ver el código</a>
+          </div>
+        </div>
+        <div class="media">
+          <video muted loop playsinline preload="none" poster="assets/img/mis-finanzas.png" data-video="assets/video/mis-finanzas.webm"></video>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <div class="cuerpo">
+          <h3 data-i18n="p5.nombre">Piel Sana</h3>
+          <p class="etq" data-i18n="proy.problema">El problema</p>
+          <p data-i18n="p5.problema">Un e-commerce completo de principio a fin, como proyecto de formación.</p>
+          <p class="etq" data-i18n="proy.solucion">Qué construí</p>
+          <p data-i18n="p5.solucion">Catálogo con control de stock, carrito, checkout y autenticación con tokens.</p>
+          <p class="stack" data-i18n="p5.stack">Django 5 · DRF · JWT · Next.js · React</p>
+          <div class="acciones">
+            <a class="btn primario" href="https://github.com/saintJordy/paginawebpielsana" target="_blank" rel="noopener" data-i18n="proy.verCodigo">Ver el código</a>
+          </div>
+        </div>
+        <div class="media">
+          <video muted loop playsinline preload="none" poster="assets/img/piel-sana-catalogo.png" data-video="assets/video/piel-sana.webm"></video>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <div class="cuerpo">
+          <h3 data-i18n="p6.nombre">Encriptador</h3>
+          <p class="etq" data-i18n="proy.problema">El problema</p>
+          <p data-i18n="p6.problema">Cifrar y descifrar texto sin instalar nada ni depender de un servidor.</p>
+          <p class="etq" data-i18n="proy.solucion">Qué construí</p>
+          <p data-i18n="p6.solucion">Funciona entero en el navegador, sin backend.</p>
+          <p class="stack" data-i18n="p6.stack">HTML · CSS · JavaScript</p>
+          <div class="acciones">
+            <a class="btn primario" href="https://github.com/saintJordy/ENCRIPTADOR" target="_blank" rel="noopener" data-i18n="proy.verCodigo">Ver el código</a>
+            <button class="btn" type="button" data-demo="assets/demos/encriptador/index.html" data-i18n="proy.probar">Probar la app</button>
+          </div>
+        </div>
+        <div class="media">
+          <video muted loop playsinline preload="none" poster="assets/img/encriptador.png" data-video="assets/video/encriptador.webm"></video>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 3. Perfil en dos columnas -->
+  <section class="seccion" id="perfil">
+    <h2 data-i18n="perfil.titulo">Mi perfil en dos columnas</h2>
+    <div class="columnas">
+      <div class="columna">
+        <h3 data-i18n="perfil.clinico">Perfil clínico</h3>
+        <ul>
+          <li data-i18n="perfil.clinico1">Enfermero Jefe en el servicio de urgencias, desde 2022.</li>
+          <li data-i18n="perfil.clinico2">20 años de experiencia en urgencias, UCI, cirugía, hospitalización y atención domiciliaria.</li>
+          <li data-i18n="perfil.clinico3">Más de 4 años de docencia en enfermería.</li>
+        </ul>
+      </div>
+      <div class="columna">
+        <h3 data-i18n="perfil.tecnico">Perfil técnico</h3>
+        <ul>
+          <li data-i18n="perfil.tecnico1">Tecnólogo en Análisis y Desarrollo de Software (SENA, en curso).</li>
+          <li data-i18n="perfil.tecnico2">Python, FastAPI, Django, React, Next.js, SQL, Excel avanzado y Power Query.</li>
+          <li data-i18n="perfil.tecnico3">Power BI en formación, con un tablero de indicadores ya construido.</li>
+          <li data-i18n="perfil.tecnico4">Inglés A2: leo documentación técnica y la entiendo; el trabajo lo hago en español.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Lo que estoy buscando -->
+  <section class="seccion" id="busco">
+    <h2 data-i18n="busco.titulo">Lo que estoy buscando</h2>
+    <div class="busco">
+      <div>
+        <h3 data-i18n="busco.rol">Rol objetivo</h3>
+        <p data-i18n="busco.rolTxt">Datos, sistemas, soporte o automatización de procesos, en salud o en software.</p>
+      </div>
+      <div>
+        <h3 data-i18n="busco.modo">Modalidad</h3>
+        <p data-i18n="busco.modoTxt">100 % remoto. Base en Popayán, Cauca (Cali alcanzable).</p>
+      </div>
+      <div>
+        <h3 data-i18n="busco.motivo">Por qué el cambio</h3>
+        <p data-i18n="busco.motivoTxt">Quiero dedicarme a construir herramientas que mejoren la operación diaria de un equipo, y hacerlo desde mi ciudad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Certificaciones -->
+  <section class="seccion" id="certificaciones">
+    <h2 data-i18n="cert.titulo">Certificaciones y formación</h2>
+    <div class="columnas">
+      <div class="columna">
+        <h3 data-i18n="cert.datos">Datos, análisis y tecnología</h3>
+        <ul class="cert">
+          <li data-i18n="cert.c1">Scrum Fundamentals Certified (ID 1173016) — SCRUMstudy, 2026</li>
+          <li data-i18n="cert.c2">Fundamentos en Analítica de Datos (90 h) — DS4A / Correlation One / MINTIC, 2022</li>
+          <li data-i18n="cert.c3">Data Analysis with Python — IBM / Coursera, 2025</li>
+          <li data-i18n="cert.c4">Python for Data Science, AI &amp; Development — IBM / Coursera, 2025</li>
+          <li data-i18n="cert.c5">Machine Learning with Python — IBM / Coursera, 2025</li>
+          <li data-i18n="cert.c6">Deep Learning with Keras — IBM / Coursera, 2025</li>
+          <li data-i18n="cert.c7">Developing AI Applications with Python and Flask — IBM / Coursera, 2025</li>
+          <li data-i18n="cert.c8">Building Generative AI-Powered Applications with Python — IBM / Coursera, 2025</li>
+          <li data-i18n="cert.c9">Generative AI and LLMs: Architecture and Data — IBM / Coursera, 2025</li>
+          <li data-i18n="cert.c10">Aspectos básicos: Datos, datos, en todas partes — Google / Coursera, 2025</li>
+          <li data-i18n="cert.c11">Formula preguntas para tomar decisiones basadas en datos — Google / Coursera, 2025</li>
+          <li data-i18n="cert.c12">Generación de Inteligencia Artificial (12 h) — Eidos Global / Microsoft, 2025</li>
+        </ul>
+      </div>
+      <div class="columna">
+        <h3 data-i18n="cert.salud">Salud y atención clínica</h3>
+        <ul class="cert">
+          <li data-i18n="cert.s1">Manejo de Pruebas en Punto de Atención (POCT) — GESWORK M&amp;T S.A.S, 2025</li>
+          <li data-i18n="cert.s2">Atención a la 1ª, 2ª y 3ª víctima de los eventos adversos (80 h) — 2024</li>
+          <li data-i18n="cert.s3">mhGAP Humanitario — OPS, 2024</li>
+          <li data-i18n="cert.s4">Diagnóstico y manejo clínico del dengue — OPS, 2024</li>
+          <li data-i18n="cert.s5">ACSM / AQS / AVS / GDS (45 h cada uno) — 2024</li>
+          <li data-i18n="cert.s6">Seminario de Profundización en Farmacología Hospitalaria y de Emergencias — CAT Popayán, 2019</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Contacto -->
+  <section class="seccion contacto" id="contacto">
+    <h2 data-i18n="contacto.titulo">Contacto</h2>
+    <p class="sub" data-i18n="contacto.sub">Respondo rápido. Si necesitas el CV en otro formato o quieres ver un proyecto funcionando, escríbeme.</p>
+    <div class="botones">
+      <a class="btn primario" href="mailto:jorgeuke@gmail.com" data-i18n="contacto.correo">jorgeuke@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/jorge-eliecer-laguna-arenas-86876359" target="_blank" rel="noopener" data-i18n="contacto.linkedin">LinkedIn</a>
+      <a class="btn" href="https://github.com/saintJordy" target="_blank" rel="noopener" data-i18n="contacto.github">GitHub</a>
+      <a class="btn" href="mailto:jorgeuke@gmail.com?subject=Solicitud%20de%20CV%20-%20Portafolio" data-i18n="contacto.cv">Pedir el CV (PDF, 2 páginas)</a>
+    </div>
+  </section>
+
+</main>
+</div>
+
+<footer class="pie">
+  <p data-i18n="pie.texto">Portafolio de Jorge Eliecer Laguna Arenas · Popayán, Cauca, Colombia</p>
+  <p class="pie-codigo" data-i18n="pie.codigo">El código de esta web es abierto: HTML, CSS y JavaScript, sin frameworks.</p>
+</footer>
+
+<!-- Ventana para probar las apps en vivo -->
+<div class="visor" id="visor" hidden>
+  <div class="visor-caja" role="dialog" aria-modal="true" aria-label="Demo">
+    <div class="visor-barra">
+      <span id="visor-titulo">Demo</span>
+      <button type="button" id="visor-cerrar" data-i18n="proy.cerrar">Cerrar</button>
+    </div>
+    <iframe id="visor-marco" title="Demo" loading="lazy"></iframe>
+  </div>
+</div>
+
+<script src="assets/i18n.js?v=3"></script>
+<script src="assets/candil.js?v=3"></script>
+<script src="assets/app.js?v=3"></script>
+</body>
+</html>
